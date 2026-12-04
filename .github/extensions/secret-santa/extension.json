@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "secret-santa",
+      "displayName": "Secret Santa",
+      "description": "Look up your Secret Santa assignment and your recipient's gift preferences from the shared form responses.",
+      "actions": [
+        {
+          "name": "lookup_assignment",
+          "description": "Look up a participant's assigned recipient and their gift preferences.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["name"],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ]
+}
