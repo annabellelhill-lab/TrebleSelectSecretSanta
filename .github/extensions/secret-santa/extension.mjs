@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import manifest from "./extension.json" with { type: "json" };
-import data from "./data.json" with { type: "json" };
+import data from "../../../docs/data.json" with { type: "json" };
 import { CanvasError, createCanvas, joinSession } from "@microsoft/copilot-sdk/extension";
 
 const servers = new Map();
