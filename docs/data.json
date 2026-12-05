@@ -255,6 +255,28 @@
       "favoriteDrink": "Dr Pepper",
       "favoriteStores": "Target",
       "giftPreferences": "Funny, Cozy, Edible"
+    },
+    "Eva": {
+      "formName": "Eva",
+      "allergies": "Bananas",
+      "favoriteColor": "Maroon and yellow",
+      "favoriteCandy": "Chocolate Toops Venezuelan Cereal and Pirulin from HEB",
+      "favoriteSaltySnack": "Pop Corners",
+      "doNotWant": "Doesn't really mind",
+      "favoriteDrink": "Frescolita Venezuelan Soda",
+      "favoriteStores": "Five Below, Target, TJ Maxx",
+      "giftPreferences": "Useful, Funny, Cozy, Edible"
+    },
+    "Alice": {
+      "formName": "alice",
+      "allergies": "No",
+      "favoriteColor": "Teal",
+      "favoriteCandy": "Rainbow sour belts",
+      "favoriteSaltySnack": "Goya Maria cookies",
+      "doNotWant": "Only food",
+      "favoriteDrink": "Fruit punch",
+      "favoriteStores": "Ulta",
+      "giftPreferences": "Useful, Funny, Cozy, Edible"
     }
   }
 }
